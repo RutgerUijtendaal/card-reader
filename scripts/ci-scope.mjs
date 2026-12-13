@@ -27,7 +27,6 @@ function isWorkflow(filePath) {
 function isDocumentationOnly(filePath) {
   const fileName = filePath.split('/').at(-1) ?? '';
   return (
-    filePath === '.agents-location' ||
     filePath.startsWith('docs/') ||
     /\.md$/i.test(fileName) ||
     /^licen[cs]e(?:\..+)?$/i.test(fileName)
