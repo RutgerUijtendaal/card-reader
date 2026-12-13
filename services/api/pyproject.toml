@@ -10,12 +10,12 @@ readme = "README.md"
 requires-python = ">=3.12,<3.14"
 dependencies = [
   "card-reader-core",
-  "django>=5.1.0",
-  "djangorestframework>=3.15.2",
+  "django>=6.0.11,<6.1",
+  "djangorestframework>=3.18.3",
   "filelock>=3.18.0",
   "gunicorn>=23.0.0",
-  "pydantic-settings>=2.5.2",
-  "python-multipart>=0.0.12"
+  "pydantic-settings>=2.16.4",
+  "python-multipart>=0.0.34"
 ]
 
 [tool.setuptools]
