@@ -82,10 +82,15 @@ const pnpmResult = pnpmUserAgentVersion
   ? { ok: true, output: pnpmUserAgentVersion }
   : runTool('pnpm', ['--version']);
 const pnpmVersion = parseVersion(pnpmResult.output);
-if (pnpmResult.ok && pnpmVersion && pnpmVersion.major >= 10) {
-  pass('pnpm', `${pnpmVersion.text} (requires 10+)`);
+const supportedPnpm =
+  pnpmVersion &&
+  (pnpmVersion.major > 10 ||
+    (pnpmVersion.major === 10 &&
+      (pnpmVersion.minor > 34 || (pnpmVersion.minor === 34 && pnpmVersion.patch >= 10))));
+if (pnpmResult.ok && supportedPnpm) {
+  pass('pnpm', `${pnpmVersion.text} (requires 10.34.10+)`);
 } else {
-  fail('pnpm', `10+ is required. Install or upgrade: ${links.pnpm}`);
+  fail('pnpm', `10.34.10+ is required. Install or upgrade: ${links.pnpm}`);
 }
 
 const nativePlatform = getNativePlatformSupport();
@@ -93,10 +98,16 @@ if (nativePlatform.supported) {
   pass('Native Python', `${nativePlatform.key} is supported`);
 
   const uvResult = runTool('uv', ['--version']);
-  if (uvResult.ok) {
+  const uvVersion = parseVersion(uvResult.output);
+  const supportedUv =
+    uvVersion &&
+    (uvVersion.major > 0 ||
+      uvVersion.minor > 13 ||
+      (uvVersion.minor === 13 && uvVersion.patch >= 15));
+  if (uvResult.ok && supportedUv) {
     pass('uv', uvResult.output.split(/\r?\n/, 1)[0]);
   } else {
-    fail('uv', `not found. Install it before bootstrapping: ${links.uv}`);
+    fail('uv', `0.13.15+ is required. Install or upgrade: ${links.uv}`);
   }
 
   if (uvResult.ok) {

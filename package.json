@@ -1,7 +1,7 @@
 {
   "name": "card-reader",
   "private": true,
-  "packageManager": "pnpm@10.0.0",
+  "packageManager": "pnpm@10.34.10",
   "scripts": {
     "preflight": "node scripts/check-prerequisites.mjs",
     "deps:js": "pnpm install",
