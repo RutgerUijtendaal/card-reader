@@ -12,9 +12,9 @@ dependencies = [
   "card-reader-api",
   "card-reader-core",
   "card-reader-parser",
-  "paddlepaddle>=3.1.0",
-  "paddleocr>=3.1.0",
-  "paddlex[ocr-core]>=3.1.0",
+  "paddlepaddle>=3.3.1",
+  "paddleocr>=3.8.0,<3.9",
+  "paddlex[ocr-core]>=3.8.0,<3.9",
   "pillow>=13.0.0",
   "pydantic-settings>=2.16.4"
 ]
