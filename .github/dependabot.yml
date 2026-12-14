@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      npm-compatible:
+        update-types: [minor, patch]
+  - package-ecosystem: "uv"
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      uv-compatible:
+        update-types: [minor, patch]

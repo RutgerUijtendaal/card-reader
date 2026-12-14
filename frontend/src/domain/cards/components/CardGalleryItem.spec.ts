@@ -245,7 +245,7 @@ describe('CardGalleryItem', () => {
     const panel = document.body.querySelector<HTMLElement>('.shared-element-hover-panel');
     expect(panel).not.toBeNull();
     expect(panel?.style.position).toBe('fixed');
-    expect(panel?.style.transformOrigin).toBe('top left');
+    expect(panel?.style.transformOrigin).toBe('left top');
 
     await nextTick();
     await vi.runOnlyPendingTimersAsync();
