@@ -11,7 +11,7 @@ on:
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
   UV_CACHE_DIR: ./.uv-cache
-  UV_VERSION: 0.12.3
+  UV_VERSION: 0.13.15
 
 permissions:
   contents: read

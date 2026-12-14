@@ -1,4 +1,5 @@
-FROM ghcr.io/astral-sh/uv:python3.12-bookworm-slim AS builder
+FROM python:3.12-slim-bookworm AS builder
+COPY --from=ghcr.io/astral-sh/uv:0.13.15 /uv /uvx /bin/
 
 ENV UV_LINK_MODE=copy \
     DJANGO_SETTINGS_MODULE=card_reader_core.django_settings \
@@ -28,7 +29,8 @@ COPY services/parser/src ./services/parser/src
 
 RUN uv sync --frozen --package card-reader-parser --no-dev
 
-FROM ghcr.io/astral-sh/uv:python3.12-bookworm-slim
+FROM python:3.12-slim-bookworm
+COPY --from=ghcr.io/astral-sh/uv:0.13.15 /uv /uvx /bin/
 
 ENV UV_LINK_MODE=copy \
     DJANGO_SETTINGS_MODULE=card_reader_core.django_settings \

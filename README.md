@@ -29,9 +29,9 @@ https://trello.com/b/sCM4JM5V/cards
 ## Prerequisites
 
 - [Node.js 22+](https://nodejs.org/en/download)
-- [`pnpm` 10+](https://pnpm.io/installation)
+- [`pnpm` 10.34.10](https://pnpm.io/installation)
 - Python 3.12 or 3.13 (`.python-version` pins development to 3.12)
-- [`uv`](https://docs.astral.sh/uv/getting-started/installation/) for Python and workspace dependency management
+- [`uv` 0.13.15 or newer](https://docs.astral.sh/uv/getting-started/installation/) for Python and workspace dependency management
 - [Docker](https://docs.docker.com/get-started/get-docker/) is optional and only needed for container workflows
 
 These are system tools. `pnpm bootstrap:dev` installs the JavaScript and Python project dependencies
