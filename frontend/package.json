@@ -30,6 +30,7 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@types/markdown-it": "^14.2.0",
+    "@types/node": "^22.20.8",
     "@types/sortablejs": "^1.15.9",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/eslint-config-typescript": "^14.9.0",
@@ -37,7 +38,7 @@
     "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-boundaries": "^7.4.5",
     "eslint-plugin-vue": "^10.13.0",
-    "jsdom": "^31.3.0",
+    "jsdom": "^31.2.0",
     "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",

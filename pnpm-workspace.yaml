@@ -1,3 +1,12 @@
 packages:
   - frontend
   - services/*
+
+allowBuilds:
+  esbuild: true
+  unrs-resolver: true
+  vue-demi: true
+
+# Keep the URL scanning DoS fix during the pnpm 12 transition. Exact patch only.
+minimumReleaseAgeExclude:
+  - linkify-it@6.1.1

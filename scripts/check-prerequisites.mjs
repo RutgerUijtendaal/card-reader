@@ -90,13 +90,11 @@ const pnpmResult = pnpmUserAgentVersion
 const pnpmVersion = parseVersion(pnpmResult.output);
 const supportedPnpm =
   pnpmVersion &&
-  (pnpmVersion.major > 10 ||
-    (pnpmVersion.major === 10 &&
-      (pnpmVersion.minor > 34 || (pnpmVersion.minor === 34 && pnpmVersion.patch >= 10))));
+  (pnpmVersion.major > 12 || (pnpmVersion.major === 12 && pnpmVersion.minor >= 29));
 if (pnpmResult.ok && supportedPnpm) {
-  pass('pnpm', `${pnpmVersion.text} (requires 10.34.10+)`);
+  pass('pnpm', `${pnpmVersion.text} (requires 12.29.0+)`);
 } else {
-  fail('pnpm', `10.34.10+ is required. Install or upgrade: ${links.pnpm}`);
+  fail('pnpm', `12.29.0+ is required. Install or upgrade: ${links.pnpm}`);
 }
 
 const nativePlatform = getNativePlatformSupport();
