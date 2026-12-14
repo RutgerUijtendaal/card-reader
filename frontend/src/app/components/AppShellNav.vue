@@ -10,7 +10,7 @@
       <button
         v-if="collapsed && !mobile"
         type="button"
-        class="hover:theme-card-frame-muted group relative inline-flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl transition"
+        class="theme-card-frame-muted-on-hover group relative inline-flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl transition"
         aria-label="Expand sidebar"
         title="Expand sidebar"
         @click="$emit('toggleCollapse')"

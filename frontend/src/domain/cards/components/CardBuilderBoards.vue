@@ -55,7 +55,7 @@
               <input
                 :ref="setEditingSideboardInputRef"
                 v-model="editingSideboardName"
-                class="min-w-[7rem] bg-transparent text-xs font-medium outline-none"
+                class="min-w-[7rem] bg-transparent text-xs font-medium outline-hidden"
                 :aria-label="`Rename ${sideboard.name}`"
                 @click.stop
                 @keydown.enter.prevent="commitRenameSideboard()"

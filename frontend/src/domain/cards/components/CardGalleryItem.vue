@@ -93,7 +93,7 @@
                 @load="groupImageLoaded = true"
                 @error="groupImageLoaded = true"
               >
-              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/88 via-slate-950/42 to-transparent p-4">
+              <div class="absolute inset-x-0 bottom-0 bg-linear-to-t from-slate-950/88 via-slate-950/42 to-transparent p-4">
                 <div class="inline-flex max-w-[85%] flex-col gap-1 rounded-2xl border border-white/14 bg-slate-950/42 px-3 py-2 shadow-lg backdrop-blur-md">
                   <p class="text-sm font-semibold tracking-tight text-white drop-shadow-[0_1px_2px_rgba(15,23,42,0.85)]">
                     {{ groupItem?.group_name }}

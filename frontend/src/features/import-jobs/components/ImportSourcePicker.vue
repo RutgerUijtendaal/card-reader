@@ -84,7 +84,7 @@
           </p>
         </div>
         <button
-          class="theme-link rounded px-1 text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-input-focus)]"
+          class="theme-link rounded px-1 text-sm font-medium focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-[var(--color-input-focus)]"
           type="button"
           @click="clearSelection"
         >
