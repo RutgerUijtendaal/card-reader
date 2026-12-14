@@ -1,7 +1,7 @@
 {
   "name": "card-reader",
   "private": true,
-  "packageManager": "pnpm@10.34.10",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
@@ -26,12 +26,5 @@
   },
   "devDependencies": {
     "turbo": "^2.11.14"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild",
-      "unrs-resolver",
-      "vue-demi"
-    ]
   }
 }
