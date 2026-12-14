@@ -24,9 +24,6 @@ pythonpath = ["tests", "../parser/src", "../api/src", "../core/src"]
 testpaths = ["tests"]
 DJANGO_SETTINGS_MODULE = "card_reader_api.project.test_settings"
 
-[tool.ruff]
-line-length = 100
-
 [tool.mypy]
 python_version = "3.12"
 files = ["tests"]
@@ -37,8 +34,8 @@ warn_unused_ignores = true
 
 [dependency-groups]
 dev = [
-    "mypy>=1.11.2",
-    "pytest>=8.3.3",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
     "pytest-django>=4.11.1",
-    "ruff>=0.6.9",
+    "ruff>=0.17.7",
 ]

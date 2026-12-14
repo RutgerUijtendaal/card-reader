@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-from typing import ClassVar
-
 import card_reader_core.models.base
 import django.db.models.deletion
 from django.conf import settings
@@ -9,7 +7,7 @@ from django.db import migrations, models
 
 
 class Migration(migrations.Migration):
-    dependencies: ClassVar[list[tuple[str, str]]] = [
+    dependencies: list[tuple[str, str]] = [
         ("card_reader_core", "0028_content_versions"),
         migrations.swappable_dependency(settings.AUTH_USER_MODEL),
     ]

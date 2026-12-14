@@ -111,7 +111,8 @@ class MyEncounterListView(PublicEncounterListView):
     def post(self, request: Request) -> Response:
         actor = request_actor(request)
         try:
-            EncounterService.check_official_field(request.data, actor)
+            if isinstance(request.data, dict):
+                EncounterService.check_official_field(request.data, actor)
         except encounters.EncounterForbidden as exc:
             return Response({"detail": str(exc)}, status=403)
         try:

@@ -13,6 +13,7 @@ from rest_framework.views import APIView
 
 from card_reader_api.auth.password_flow import PasswordSetupService
 from card_reader_api.common.auth_access import capability_payload, is_authenticated
+from card_reader_api.common.request_data import request_object
 from card_reader_core.services.user_activity import UserActivityService
 
 
@@ -20,8 +21,9 @@ class LoginView(APIView):
     permission_classes = [AllowAny]
 
     def post(self, request: Request) -> Response:
-        username = str(request.data.get("username", ""))
-        password = str(request.data.get("password", ""))
+        data = request_object(request)
+        username = str(data.get("username", ""))
+        password = str(data.get("password", ""))
         user = authenticate(request, username=username, password=password)
         if user is None:
             return Response({"detail": "Invalid credentials"}, status=status.HTTP_401_UNAUTHORIZED)
@@ -70,9 +72,10 @@ class PasswordSetupView(APIView):
         return Response(response_payload, status=status.HTTP_200_OK if result.valid else status.HTTP_400_BAD_REQUEST)
 
     def post(self, request: Request) -> Response:
-        uid = str(request.data.get("uid", "")).strip()
-        token = str(request.data.get("token", "")).strip()
-        password = str(request.data.get("password", ""))
+        data = request_object(request)
+        uid = str(data.get("uid", "")).strip()
+        token = str(data.get("token", "")).strip()
+        password = str(data.get("password", ""))
         try:
             user: AbstractBaseUser = PasswordSetupService().set_password(
                 uid=uid,

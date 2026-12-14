@@ -146,7 +146,7 @@ class ImportUploadSerializer(serializers.Serializer[dict[str, object]]):
     )
     card_mana_family_override = serializers.CharField(required=False, default="[]")
 
-    def validate_files(self, value: list[UploadedFile]) -> list[UploadedFile]:
+    def validate_files(self, value: list[UploadedFile[bytes]]) -> list[UploadedFile[bytes]]:
         if not value:
             raise serializers.ValidationError("At least one file is required")
         return value

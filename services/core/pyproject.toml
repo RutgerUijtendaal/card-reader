@@ -9,7 +9,7 @@ description = "Shared core runtime and data layer for Card Reader services"
 readme = "README.md"
 requires-python = ">=3.12,<3.14"
 dependencies = [
-  "django>=6.0.11,<6.1",
+  "django>=6.1.4,<6.2",
   "filelock>=4.5.3",
   "markdown-it-py>=4.0.0",
   "pillow>=13.0.0",
@@ -26,9 +26,6 @@ include = ["card_reader_core*"]
 [tool.setuptools.package-data]
 card_reader_core = ["py.typed"]
 
-[tool.ruff]
-line-length = 100
-
 [tool.pytest.ini_options]
 DJANGO_SETTINGS_MODULE = "card_reader_core.django_settings"
 
@@ -38,9 +35,9 @@ strict = true
 
 [dependency-groups]
 dev = [
-    "mypy>=1.11.2",
-    "pytest>=8.3.3",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
     "pytest-django>=4.11.1",
-    "ruff>=0.6.9",
+    "ruff>=0.17.7",
     "django-stubs>=6.0.3",
 ]

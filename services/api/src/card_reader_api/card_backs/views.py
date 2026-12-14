@@ -13,6 +13,7 @@ from card_reader_api.card_backs.serializers import (
     current_card_back_payload,
     public_card_back_payload,
 )
+from card_reader_api.common.request_data import request_object
 from card_reader_api.common.responses import bad_request, serializer_error
 from card_reader_core.models import PLAYER_CARD_POOL
 from card_reader_core.services.card_backs import (
@@ -86,7 +87,7 @@ class AdminCardBackUploadView(APIView):
         serializer = CardBackUploadSerializer(
             data={
                 "file": request.FILES.get("file"),
-                "label": request.data.get("label"),
+                "label": request_object(request).get("label"),
             }
         )
         if not serializer.is_valid():

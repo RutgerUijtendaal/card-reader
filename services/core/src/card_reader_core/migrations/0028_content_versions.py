@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-from typing import ClassVar
-
 import card_reader_core.models.base
 import django.db.models.deletion
 from django.db import migrations, models
@@ -49,7 +47,7 @@ def backfill_content_versions(apps, _schema_editor) -> None:  # type: ignore[no-
 
 
 class Migration(migrations.Migration):
-    dependencies: ClassVar[list[tuple[str, str]]] = [
+    dependencies: list[tuple[str, str]] = [
         ("card_reader_core", "0027_card_deck_building_config"),
     ]
 
