@@ -264,7 +264,7 @@
 </template>
 
 <script setup lang="ts">
-import { RefreshCw } from 'lucide-vue-next';
+import { RefreshCw } from '@lucide/vue';
 import { computed, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import AppPageHeader from '@/shared/components/app/AppPageHeader.vue';

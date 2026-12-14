@@ -25,7 +25,7 @@
 </template>
 
 <script setup lang="ts">
-import { LayoutGrid, List } from 'lucide-vue-next';
+import { LayoutGrid, List } from '@lucide/vue';
 import type { CardCollectionLayout } from '@/domain/cards/composables/useCardCollectionLayout';
 
 defineProps<{ modelValue: CardCollectionLayout }>();

@@ -136,7 +136,7 @@
 </template>
 
 <script setup lang="ts">
-import { Bell, BookOpenText, ChevronDown, ExternalLink, Flag, Layers3, RefreshCw } from 'lucide-vue-next';
+import { Bell, BookOpenText, ChevronDown, ExternalLink, Flag, Layers3, RefreshCw } from '@lucide/vue';
 import { computed, ref } from 'vue';
 import { RouterLink, useRouter } from 'vue-router';
 import { buildNotificationTargetLocation } from '@/domain/notifications/notificationRouteState';

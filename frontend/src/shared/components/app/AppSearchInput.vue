@@ -21,7 +21,7 @@
 
 <script setup lang="ts">
 import { computed, ref, useSlots } from 'vue';
-import { Search } from 'lucide-vue-next';
+import { Search } from '@lucide/vue';
 
 withDefaults(
   defineProps<{

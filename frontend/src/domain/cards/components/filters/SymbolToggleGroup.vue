@@ -101,7 +101,7 @@
 
 <script setup lang="ts">
 import { ref } from 'vue';
-import { ChevronDown, RotateCcw } from 'lucide-vue-next';
+import { ChevronDown, RotateCcw } from '@lucide/vue';
 import SymbolToken from '@/domain/cards/components/SymbolToken.vue';
 import type { SymbolFilterOption } from '@/domain/cards/types';
 import {

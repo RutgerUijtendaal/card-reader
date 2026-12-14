@@ -175,7 +175,7 @@
 </template>
 
 <script setup lang="ts">
-import { Play, RotateCcw } from 'lucide-vue-next';
+import { Play, RotateCcw } from '@lucide/vue';
 import AppSearchInput from '@/shared/components/app/AppSearchInput.vue';
 import DeckCompactCard from '@/domain/decks/components/DeckCompactCard.vue';
 import DeckLoadingSkeleton from '@/shared/components/CollectionLoadingSkeleton.vue';

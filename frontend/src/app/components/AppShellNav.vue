@@ -176,7 +176,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { ChevronRight, LogIn, PanelLeftClose, PanelLeftOpen, X } from 'lucide-vue-next';
+import { ChevronRight, LogIn, PanelLeftClose, PanelLeftOpen, X } from '@lucide/vue';
 import { RouterLink, useRoute, useRouter } from 'vue-router';
 import AppAccountMenu from '@/app/components/AppAccountMenu.vue';
 import AppHotkeysPanel from '@/app/components/AppHotkeysPanel.vue';

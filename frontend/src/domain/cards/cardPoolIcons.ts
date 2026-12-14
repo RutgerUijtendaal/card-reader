@@ -1,4 +1,4 @@
-import { Scale, Shield } from 'lucide-vue-next';
+import { Scale, Shield } from '@lucide/vue';
 import type { Component } from 'vue';
 import EvilPoolIcon from '@/domain/cards/components/EvilPoolIcon.vue';
 import type { CardPool } from '@/domain/cards/cardPools';

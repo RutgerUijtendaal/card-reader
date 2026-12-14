@@ -139,7 +139,7 @@
 </template>
 
 <script setup lang="ts">
-import { AlertTriangle, ChevronDown, ExternalLink } from 'lucide-vue-next';
+import { AlertTriangle, ChevronDown, ExternalLink } from '@lucide/vue';
 import { computed } from 'vue';
 import { operationsLinkUrl } from '@/domain/operations/api';
 import type { OperationsQueueItem } from '@/domain/operations/types';

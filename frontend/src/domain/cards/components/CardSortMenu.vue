@@ -38,7 +38,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { ArrowUpDown } from 'lucide-vue-next';
+import { ArrowUpDown } from '@lucide/vue';
 import PopoverOptionList, { type PopoverOptionItem } from '@/domain/cards/components/PopoverOptionList.vue';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';
 import { cardSortOptions, getCardSortCompactLabel, getCardSortLabel, type CardSort } from '@/domain/cards/utils/gallery/cardSort';

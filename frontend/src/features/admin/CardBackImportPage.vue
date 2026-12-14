@@ -148,7 +148,7 @@
 import { computed, onMounted, onScopeDispose, ref } from 'vue';
 import { onBeforeRouteLeave } from 'vue-router';
 import { useEventListener } from '@vueuse/core';
-import { ImagePlus } from 'lucide-vue-next';
+import { ImagePlus } from '@lucide/vue';
 import AppPageHeader from '@/shared/components/app/AppPageHeader.vue';
 import AppPageLayout from '@/shared/components/app/AppPageLayout.vue';
 import AppStickyAside from '@/shared/components/app/AppStickyAside.vue';

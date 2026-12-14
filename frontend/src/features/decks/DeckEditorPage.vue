@@ -373,7 +373,7 @@ import {
   Save,
   Trash2,
   TriangleAlert,
-} from 'lucide-vue-next';
+} from '@lucide/vue';
 import BuilderWorkspaceLayout from '@/shared/components/builders/BuilderWorkspaceLayout.vue';
 import BuilderStatusBar from '@/shared/components/builders/BuilderStatusBar.vue';
 import BuilderSaveStatus from '@/shared/components/builders/BuilderSaveStatus.vue';

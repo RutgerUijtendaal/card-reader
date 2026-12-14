@@ -92,7 +92,7 @@
 </template>
 
 <script setup lang="ts">
-import { ArrowUpCircle } from 'lucide-vue-next';
+import { ArrowUpCircle } from '@lucide/vue';
 import { formatCardContentVersion, type CardVersionDetail } from '@/domain/cards/types';
 
 withDefaults(

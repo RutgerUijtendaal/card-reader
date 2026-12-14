@@ -40,7 +40,7 @@
 
 <script setup lang="ts">
 import { computed, ref, type ComponentPublicInstance } from 'vue';
-import { TriangleAlert } from 'lucide-vue-next';
+import { TriangleAlert } from '@lucide/vue';
 import { RouterLink, type RouteLocationRaw } from 'vue-router';
 import CardRowHoverPreview from '@/domain/cards/components/CardRowHoverPreview.vue';
 import SymbolizedText from '@/domain/cards/components/SymbolizedText.vue';

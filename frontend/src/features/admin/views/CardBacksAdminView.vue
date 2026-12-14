@@ -410,7 +410,7 @@ import { computed, onMounted, ref } from 'vue';
 import { RouterLink } from 'vue-router';
 import AppSelect from '@/shared/components/app/AppSelect.vue';
 import { matchesCardBackUsage, type CardBackUsage } from '@/features/admin/utils/cardBackImport';
-import { ArrowRight, ImageOff, Images, Plus, RefreshCw, SlidersHorizontal } from 'lucide-vue-next';
+import { ArrowRight, ImageOff, Images, Plus, RefreshCw, SlidersHorizontal } from '@lucide/vue';
 import { toast } from 'vue-sonner';
 import { toAbsoluteApiUrl } from '@/shared/api/client';
 import { getApiErrorMessageWithCause as extractErrorMessage } from '@/shared/api/errors';

@@ -153,7 +153,7 @@
 </template>
 
 <script setup lang="ts">
-import { ArrowLeft, ArrowRight, ChevronsLeftRight } from 'lucide-vue-next';
+import { ArrowLeft, ArrowRight, ChevronsLeftRight } from '@lucide/vue';
 import { computed, onMounted, ref } from 'vue';
 import { fetchCardVersions } from '@/domain/cards/api';
 import CardLoadingSkeleton from '@/domain/cards/components/CardLoadingSkeleton.vue';

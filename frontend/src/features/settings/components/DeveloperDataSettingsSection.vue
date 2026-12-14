@@ -229,7 +229,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from 'vue';
 import { useIntervalFn } from '@vueuse/core';
-import { Check, Copy, Download, KeyRound, LoaderCircle, PackagePlus } from 'lucide-vue-next';
+import { Check, Copy, Download, KeyRound, LoaderCircle, PackagePlus } from '@lucide/vue';
 import {
   createDeveloperDataBuild,
   createDeveloperDataGrant,

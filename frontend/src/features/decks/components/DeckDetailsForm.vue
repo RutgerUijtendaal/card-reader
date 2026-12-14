@@ -77,7 +77,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { ArrowRight } from 'lucide-vue-next';
+import { ArrowRight } from '@lucide/vue';
 import CollectionVisibilityField from '@/shared/components/builders/CollectionVisibilityField.vue';
 import CardBuilderDetailsFields from '@/domain/cards/components/CardBuilderDetailsFields.vue';
 import ChoicePill from '@/shared/components/ChoicePill.vue';

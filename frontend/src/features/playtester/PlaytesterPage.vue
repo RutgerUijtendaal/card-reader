@@ -259,7 +259,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useEventListener } from '@vueuse/core';
-import { BookOpenText } from 'lucide-vue-next';
+import { BookOpenText } from '@lucide/vue';
 import { useRoute, useRouter } from 'vue-router';
 import { toAbsoluteApiUrl } from '@/shared/api/client';
 import AppPageHeader from '@/shared/components/app/AppPageHeader.vue';

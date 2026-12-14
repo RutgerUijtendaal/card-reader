@@ -159,7 +159,7 @@
 
 <script setup lang="ts">
 import { computed, onMounted } from 'vue';
-import { GitMerge, SquarePen } from 'lucide-vue-next';
+import { GitMerge, SquarePen } from '@lucide/vue';
 import { useRouter } from 'vue-router';
 import AppPageHeader from '@/shared/components/app/AppPageHeader.vue';
 import AppHeaderAction from '@/shared/components/app/AppHeaderAction.vue';

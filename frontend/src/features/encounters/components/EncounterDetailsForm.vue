@@ -75,7 +75,7 @@
 <script setup lang="ts">
 import CollectionVisibilityField from '@/shared/components/builders/CollectionVisibilityField.vue';
 import { useAuthStore } from '@/domain/session/store';
-import { ArrowRight } from 'lucide-vue-next';
+import { ArrowRight } from '@lucide/vue';
 import CardBuilderDetailsFields from '@/domain/cards/components/CardBuilderDetailsFields.vue';
 import { CARD_FACTION_OPTIONS, type CardFaction } from '@/domain/cards/cardFactions';
 import AppFormSection from '@/shared/components/app/AppFormSection.vue';

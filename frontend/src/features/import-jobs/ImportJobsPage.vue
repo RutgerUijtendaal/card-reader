@@ -434,7 +434,7 @@ import { CARD_ROLE_OPTIONS } from '@/domain/cards/cardRoles';
 import { CARD_FACTION_OPTIONS } from '@/domain/cards/cardFactions';
 import { CARD_POOL_OPTIONS } from '@/domain/cards/cardPools';
 import { MANA_FAMILY_OPTIONS } from '@/domain/cards/manaFamilies';
-import { Info } from 'lucide-vue-next';
+import { Info } from '@lucide/vue';
 import { computed } from 'vue';
 import { onBeforeRouteLeave } from 'vue-router';
 import ImportActivityPanel from '@/features/import-jobs/components/ImportActivityPanel.vue';

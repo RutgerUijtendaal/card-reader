@@ -46,7 +46,7 @@
 
 <script setup lang="ts">
 import { useId } from 'vue';
-import { ChevronDown } from 'lucide-vue-next';
+import { ChevronDown } from '@lucide/vue';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';
 
 withDefaults(

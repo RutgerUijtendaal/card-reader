@@ -196,7 +196,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
 import { RouterLink } from 'vue-router';
-import { X } from 'lucide-vue-next';
+import { X } from '@lucide/vue';
 import { useIntersectionObserver } from '@vueuse/core';
 import { CARD_FACTION_OPTIONS } from '@/domain/cards/cardFactions';
 import { useAuthStore } from '@/domain/session/store';

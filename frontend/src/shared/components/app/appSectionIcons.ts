@@ -13,7 +13,7 @@ import {
   Settings,
   SlidersHorizontal,
   Upload,
-} from 'lucide-vue-next';
+} from '@lucide/vue';
 
 export const APP_SECTION_ICONS = {
   home: House,

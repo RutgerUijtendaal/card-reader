@@ -169,7 +169,7 @@
 <script setup lang="ts">
 import { useScroll, useTimeoutFn } from '@vueuse/core';
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue';
-import { Copy, Download, Pencil } from 'lucide-vue-next';
+import { Copy, Download, Pencil } from '@lucide/vue';
 import { onBeforeRouteLeave, useRoute, useRouter } from 'vue-router';
 import { useCsvExport } from '@/shared/composables/useCsvExport';
 import AppHeaderAction from '@/shared/components/app/AppHeaderAction.vue';

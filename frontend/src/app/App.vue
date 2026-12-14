@@ -90,7 +90,7 @@
 <script setup lang="ts">
 import { computed, ref, watch, watchEffect } from 'vue';
 import { useEventListener, useLocalStorage, useMediaQuery, useResizeObserver } from '@vueuse/core';
-import { Menu } from 'lucide-vue-next';
+import { Menu } from '@lucide/vue';
 import { Toaster } from 'vue-sonner';
 import { RouterLink, useRoute, useRouter } from 'vue-router';
 import AppShellNav from '@/app/components/AppShellNav.vue';

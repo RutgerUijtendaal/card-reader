@@ -153,7 +153,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { SlidersHorizontal } from 'lucide-vue-next';
+import { SlidersHorizontal } from '@lucide/vue';
 import AppSelect from '@/shared/components/app/AppSelect.vue';
 import PopoverOptionList, { type PopoverOptionItem } from '@/domain/cards/components/PopoverOptionList.vue';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';

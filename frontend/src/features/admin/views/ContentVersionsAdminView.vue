@@ -199,7 +199,7 @@
 
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from 'vue';
-import { Copy, Pencil } from 'lucide-vue-next';
+import { Copy, Pencil } from '@lucide/vue';
 import { RouterLink } from 'vue-router';
 import CardGalleryItem from '@/domain/cards/components/CardGalleryItem.vue';
 import { fetchContentVersionCards, fetchContentVersions, updateContentVersion } from '@/features/admin/api/contentVersions';

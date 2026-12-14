@@ -141,7 +141,7 @@
 </template>
 
 <script setup lang="ts">
-import { CheckCheck, Flag, Inbox, RefreshCw } from 'lucide-vue-next';
+import { CheckCheck, Flag, Inbox, RefreshCw } from '@lucide/vue';
 import { computed, onMounted, ref, watch } from 'vue';
 import type { Component } from 'vue';
 import { toast } from 'vue-sonner';

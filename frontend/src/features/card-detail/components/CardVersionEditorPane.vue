@@ -611,7 +611,7 @@
 
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
-import { Lock } from 'lucide-vue-next';
+import { Lock } from '@lucide/vue';
 import AppSelect from '@/shared/components/app/AppSelect.vue';
 import CardMarkupEditor from '@/domain/cards/components/CardMarkupEditor.vue';
 import SymbolToken from '@/domain/cards/components/SymbolToken.vue';

@@ -120,7 +120,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
-import { LogIn, UserPlus } from 'lucide-vue-next';
+import { LogIn, UserPlus } from '@lucide/vue';
 import { submitAccessRequest } from '@/domain/session/api';
 import { useAuthStore } from '@/domain/session/store';
 import { getApiErrorMessage as extractErrorMessage } from '@/shared/api/errors';
