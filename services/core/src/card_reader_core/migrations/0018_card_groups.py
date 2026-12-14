@@ -1,13 +1,12 @@
 from __future__ import annotations
 
 import card_reader_core.models.base
-from typing import ClassVar
 
 from django.db import migrations, models
 
 
 class Migration(migrations.Migration):
-    dependencies: ClassVar[list[tuple[str, str]]] = [("card_reader_core", "0017_metadata_suggestions")]
+    dependencies: list[tuple[str, str]] = [("card_reader_core", "0017_metadata_suggestions")]
 
     operations = [
         migrations.CreateModel(

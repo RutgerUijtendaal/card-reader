@@ -1492,6 +1492,17 @@ def test_logout_accepts_trusted_frontend_origin() -> None:
     assert response.status_code == 204
 
 
+def test_login_rejects_non_object_request_data() -> None:
+    response = Client(HTTP_HOST="localhost").post(
+        "/auth/login",
+        data="[]",
+        content_type="application/json",
+    )
+
+    assert response.status_code == 400
+    assert response.json()["detail"] == "Expected an object."
+
+
 def test_login_and_current_user() -> None:
     username = "auth-test-user"
     password = "auth-test-password"

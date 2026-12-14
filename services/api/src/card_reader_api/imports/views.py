@@ -5,6 +5,7 @@ from rest_framework.request import Request
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
+from card_reader_api.common.request_data import request_object
 from card_reader_api.common.responses import bad_request, not_found, serializer_error
 from card_reader_api.imports.serializers import (
     ImportUploadSerializer,
@@ -39,17 +40,18 @@ class CurrentContentVersionView(APIView):
 
 class ImportUploadView(APIView):
     def post(self, request: Request) -> Response:
+        data = request_object(request)
         upload_data: dict[str, object] = {
-            "options_json": request.data.get("options_json", "{}"),
+            "options_json": data.get("options_json", "{}"),
             "files": request.FILES.getlist("files"),
-            "card_role_mode": request.data.get("card_role_mode", "automatic"),
-            "card_role_override": request.data.get("card_role_override", "[]"),
-            "card_faction_mode": request.data.get("card_faction_mode", "automatic"),
-            "card_faction_override": request.data.get("card_faction_override", "[]"),
-            "card_mana_family_mode": request.data.get(
+            "card_role_mode": data.get("card_role_mode", "automatic"),
+            "card_role_override": data.get("card_role_override", "[]"),
+            "card_faction_mode": data.get("card_faction_mode", "automatic"),
+            "card_faction_override": data.get("card_faction_override", "[]"),
+            "card_mana_family_mode": data.get(
                 "card_mana_family_mode", "automatic"
             ),
-            "card_mana_family_override": request.data.get(
+            "card_mana_family_override": data.get(
                 "card_mana_family_override", "[]"
             ),
         }
@@ -60,8 +62,8 @@ class ImportUploadView(APIView):
             "content_version_description",
             "card_pool",
         ):
-            if required_field in request.data:
-                upload_data[required_field] = request.data[required_field]
+            if required_field in data:
+                upload_data[required_field] = data[required_field]
 
         serializer = ImportUploadSerializer(data=upload_data)
         if not serializer.is_valid():

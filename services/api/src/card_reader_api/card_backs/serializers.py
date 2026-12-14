@@ -78,7 +78,7 @@ class CardBackUploadSerializer(serializers.Serializer[dict[str, object]]):
     file = serializers.FileField()
     label = serializers.CharField(required=False, allow_blank=True, allow_null=True)  # type: ignore[assignment]
 
-    def validate_file(self, value: UploadedFile) -> UploadedFile:
+    def validate_file(self, value: UploadedFile[bytes]) -> UploadedFile[bytes]:
         if not value.name:
             raise serializers.ValidationError("file is required")
         return value

@@ -1,12 +1,10 @@
 from __future__ import annotations
 
-from typing import ClassVar
-
 from django.db import migrations, models
 
 
 class Migration(migrations.Migration):
-    dependencies: ClassVar[list[tuple[str, str]]] = [("card_reader_core", "0025_card_aliases_and_merge_redirects")]
+    dependencies: list[tuple[str, str]] = [("card_reader_core", "0025_card_aliases_and_merge_redirects")]
 
     operations = [
         migrations.AddField(

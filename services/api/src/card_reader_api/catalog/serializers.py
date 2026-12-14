@@ -196,7 +196,7 @@ class SymbolWriteSerializer(serializers.Serializer[dict[str, object]]):
 class SymbolAssetUploadSerializer(serializers.Serializer[dict[str, object]]):
     file = serializers.FileField()
 
-    def validate_file(self, value: UploadedFile) -> UploadedFile:
+    def validate_file(self, value: UploadedFile[bytes]) -> UploadedFile[bytes]:
         if not value.name:
             raise serializers.ValidationError("file is required")
         return value

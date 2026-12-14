@@ -62,7 +62,7 @@ class StagedImportUpload:
     @classmethod
     def publish(
         cls,
-        uploads: list[tuple[UploadedFile, str]],
+        uploads: list[tuple[UploadedFile[bytes], str]],
         *,
         creation_key: str,
         fingerprint: str,
@@ -110,7 +110,7 @@ class StagedImportUpload:
     @classmethod
     def reconcile_existing(
         cls,
-        uploads: list[tuple[UploadedFile, str]],
+        uploads: list[tuple[UploadedFile[bytes], str]],
         *,
         creation_key: str,
         fingerprint: str,
@@ -208,7 +208,7 @@ class ImportUploadAdmission:
             card_faction_override=card_faction_override,
             card_mana_family_mode=card_mana_family_mode,
             card_mana_family_override=card_mana_family_override,
-            files=cast(list[UploadedFile], validated_data["files"]),
+            files=cast("list[UploadedFile[bytes]]", validated_data["files"]),
         )
         StagedImportUpload(
             creation_key=creation_key,
@@ -260,7 +260,7 @@ class ImportUploadAdmission:
         card_mana_family_mode: CardClassificationMode,
         card_mana_family_override: list[ManaFamily],
         fingerprint: str,
-        uploads: list[tuple[UploadedFile, str]],
+        uploads: list[tuple[UploadedFile[bytes], str]],
     ) -> ImportAdmissionResult:
         existing = self._service.get_job_by_creation_key(creation_key=creation_key)
         if existing is not None:
@@ -357,7 +357,7 @@ class ImportUploadAdmission:
         *,
         creation_key: str,
         fingerprint: str,
-        uploads: list[tuple[UploadedFile, str]],
+        uploads: list[tuple[UploadedFile[bytes], str]],
         error: ImportCreationRejected,
     ) -> ImportAdmissionResult:
         try:
@@ -397,7 +397,7 @@ class ImportUploadAdmission:
         self,
         *,
         staged: StagedImportUpload,
-        uploads: list[tuple[UploadedFile, str]],
+        uploads: list[tuple[UploadedFile[bytes], str]],
         fingerprint: str,
         error: Exception,
     ) -> ImportAdmissionResult:
@@ -441,7 +441,7 @@ class ImportUploadAdmission:
 
 
 def _publish_upload_atomically(
-    upload: UploadedFile,
+    upload: UploadedFile[bytes],
     *,
     target_file: Path,
     expected_checksum: str,
@@ -473,7 +473,7 @@ def _publish_upload_atomically(
 
 
 def _discard_reconciled_stage(
-    uploads: list[tuple[UploadedFile, str]],
+    uploads: list[tuple[UploadedFile[bytes], str]],
     *,
     creation_key: str,
     fingerprint: str,
@@ -507,12 +507,12 @@ def _upload_fingerprint(
     card_role_override: Sequence[str],
     card_faction_mode: str,
     card_faction_override: Sequence[str],
-    files: list[UploadedFile],
+    files: list[UploadedFile[bytes]],
     card_mana_family_mode: str = "automatic",
     card_mana_family_override: Sequence[str] = (),
-) -> tuple[str, list[tuple[UploadedFile, str]]]:
+) -> tuple[str, list[tuple[UploadedFile[bytes], str]]]:
     file_records: list[dict[str, object]] = []
-    uploads: list[tuple[UploadedFile, str]] = []
+    uploads: list[tuple[UploadedFile[bytes], str]] = []
     for upload in files:
         digest = hashlib.sha256()
         for chunk in upload.chunks():
