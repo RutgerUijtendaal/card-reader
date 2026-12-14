@@ -70,10 +70,16 @@ function runExecutable(executable, args) {
 console.log('Checking Card Reader prerequisites...');
 
 const nodeVersion = parseVersion(process.versions.node);
-if (nodeVersion && nodeVersion.major >= 22) {
-  pass('Node.js', `${nodeVersion.text} (requires 22+)`);
+const supportedNode =
+  nodeVersion &&
+  ((nodeVersion.major === 22 &&
+    (nodeVersion.minor > 22 || (nodeVersion.minor === 22 && nodeVersion.patch >= 2))) ||
+    (nodeVersion.major === 24 && nodeVersion.minor >= 15) ||
+    nodeVersion.major >= 26);
+if (supportedNode) {
+  pass('Node.js', `${nodeVersion.text} (requires 22.22.2+ on 22.x, 24.15+ on 24.x, or 26+)`);
 } else {
-  fail('Node.js', `22+ is required. Install or upgrade: ${links.node}`);
+  fail('Node.js', `22.22.2+ on 22.x, 24.15+ on 24.x, or 26+ is required. Install or upgrade: ${links.node}`);
 }
 
 const pnpmUserAgent = process.env.npm_config_user_agent ?? '';

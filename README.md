@@ -28,7 +28,7 @@ https://trello.com/b/sCM4JM5V/cards
 
 ## Prerequisites
 
-- [Node.js 22+](https://nodejs.org/en/download)
+- [Node.js 22.22.2+ on 22.x, 24.15+ on 24.x, or 26+](https://nodejs.org/en/download)
 - [`pnpm` 10.34.10](https://pnpm.io/installation)
 - Python 3.12 or 3.13 (`.python-version` pins development to 3.12)
 - [`uv` 0.13.15 or newer](https://docs.astral.sh/uv/getting-started/installation/) for Python and workspace dependency management

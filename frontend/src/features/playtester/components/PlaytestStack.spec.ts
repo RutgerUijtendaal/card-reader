@@ -87,10 +87,17 @@ const mountStack = (props: Partial<InstanceType<typeof PlaytestStack>['$props']>
 };
 
 const middleClick = (element: Element): void => {
-  element.dispatchEvent(new MouseEvent('pointerdown', {
+  // Synthetic events do not register an active hardware pointer in jsdom.
+  const capture = vi.spyOn(element, 'setPointerCapture').mockImplementation(() => {});
+  element.dispatchEvent(new PointerEvent('pointerdown', {
     bubbles: true,
     button: 1,
+    buttons: 4,
+    pointerId: 1,
+    pointerType: 'mouse',
   }));
+  expect(capture).toHaveBeenCalledWith(1);
+  capture.mockRestore();
 };
 
 describe('PlaytestStack', () => {
@@ -158,7 +165,7 @@ describe('PlaytestStack', () => {
     await nextTick();
     expect(document.body.querySelector('[data-testid="playtest-stack-zoom-overlay"]')).not.toBeNull();
 
-    stack.dispatchEvent(new MouseEvent('pointerup', { bubbles: true }));
+    stack.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, button: 1, pointerId: 1 }));
     await nextTick();
     expect(document.body.querySelector('[data-testid="playtest-stack-zoom-overlay"]')).toBeNull();
 

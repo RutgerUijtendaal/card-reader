@@ -311,6 +311,8 @@ const rect = (
 
 describe('PlaytesterPage', () => {
   beforeEach(() => {
+    // jsdom rejects pointer capture for synthetic events without an active device.
+    vi.spyOn(Element.prototype, 'setPointerCapture').mockImplementation(() => {});
     localStorage.clear();
     __resetHoverModePreferencesForTests();
     authState.authenticated = true;
@@ -335,6 +337,7 @@ describe('PlaytesterPage', () => {
 
   afterEach(() => {
     document.body.innerHTML = '';
+    vi.restoreAllMocks();
     vi.clearAllMocks();
     vi.unstubAllGlobals();
   });

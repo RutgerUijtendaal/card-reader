@@ -67,6 +67,13 @@ jobs:
             turbo-${{ runner.os }}-
       - name: Sync Python workspace
         run: uv --cache-dir ./.uv-cache sync --project . --all-packages --all-groups --locked
+      - name: Audit frozen Python dependencies
+        run: uv audit --frozen
+      - name: Audit pnpm lock locally against public OSV data
+        run: |
+          docker run --rm -v "$PWD/pnpm-lock.yaml:/audit/pnpm-lock.yaml:ro" \
+            ghcr.io/google/osv-scanner@sha256:a70ffffc2bfd33482953e5d6b64c6fcdb30239717a07b0f0d3ab2859ce3e4cde \
+            scan source --offline --download-offline-databases --lockfile /audit/pnpm-lock.yaml
       - name: Lint
         run: pnpm lint
       - name: Typecheck
