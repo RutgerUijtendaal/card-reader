@@ -225,6 +225,8 @@ class OcrRunner:
         try:
             engine = PaddleOCR(
                 lang="en",
+                # PaddleOCR 3.8 otherwise selects v6 for English, changing stored card keys.
+                ocr_version="PP-OCRv5",
                 device="cpu",
                 enable_mkldnn=False,
                 paddlex_config=config,
