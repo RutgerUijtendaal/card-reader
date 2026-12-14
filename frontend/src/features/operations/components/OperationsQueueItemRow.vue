@@ -2,7 +2,7 @@
   <article class="theme-divider border-b last:border-b-0">
     <button
       type="button"
-      class="grid min-h-20 w-full items-center gap-3 rounded-lg px-2 py-3 text-left transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-input-focus)] sm:grid-cols-[7.5rem_minmax(0,1fr)_9rem_2.5rem] sm:px-3"
+      class="grid min-h-20 w-full items-center gap-3 rounded-lg px-2 py-3 text-left transition focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-[var(--color-input-focus)] sm:grid-cols-[7.5rem_minmax(0,1fr)_9rem_2.5rem] sm:px-3"
       :aria-expanded="expanded"
       @click="$emit('toggle')"
     >

@@ -148,13 +148,13 @@ describe('MetadataPillGroup', () => {
           key: 'roles',
           label: 'Roles',
           options: [options[0]!],
-          selectedClass: 'theme-choice-chip-accent shadow-sm',
+          selectedClass: 'theme-choice-chip-accent shadow-xs',
         },
         {
           key: 'types',
           label: 'Types',
           options: [options[1]!],
-          selectedClass: 'theme-choice-chip-keyword shadow-sm',
+          selectedClass: 'theme-choice-chip-keyword shadow-xs',
         },
       ],
     });

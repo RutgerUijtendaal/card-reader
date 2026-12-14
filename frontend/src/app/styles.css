@@ -1,7 +1,27 @@
+@import 'tailwindcss' source('../');
 @import './styles/base.css';
 @import './styles/components.css';
 @import './styles/utilities.css';
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@source '../../index.html';
+@custom-variant dark (&:where(.dark, .dark *));
+
+@utility font-display {
+  font-family: var(--font-display);
+}
+
+/* Retain the previous preflight defaults for unstyled controls and borders. */
+@layer base {
+  button:enabled,
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+
+  *,
+  ::before,
+  ::after,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}

@@ -33,7 +33,7 @@
 
       <div class="absolute right-4 top-3 group">
         <div
-          class="theme-card-frame-muted inline-flex h-6 w-6 items-center justify-center rounded-full shadow-sm"
+          class="theme-card-frame-muted inline-flex h-6 w-6 items-center justify-center rounded-full shadow-xs"
           :class="
             parseError ? 'border-rose-200 text-rose-600' : 'border-emerald-200 text-emerald-600'
           "

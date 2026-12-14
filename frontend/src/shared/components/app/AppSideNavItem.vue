@@ -3,7 +3,7 @@
     :is="to ? RouterLink : 'button'"
     :to="to"
     :type="to ? undefined : 'button'"
-    class="theme-side-nav-item block w-full rounded-md px-3 py-2.5 text-left transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-input-focus)]"
+    class="theme-side-nav-item block w-full rounded-md px-3 py-2.5 text-left transition focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-[var(--color-input-focus)]"
     :class="itemClass"
     :aria-current="active ? 'page' : undefined"
     :aria-disabled="disabled || undefined"

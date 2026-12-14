@@ -93,7 +93,7 @@ const cardClass = computed(() => [
   'collection-tile page-card',
   props.variant ? `collection-tile-${props.variant}` : '',
   props.to
-    ? 'cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--table-canvas)]'
+    ? 'cursor-pointer focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--table-canvas)]'
     : '',
 ]);
 const navigate = (event: MouseEvent | KeyboardEvent): void => {

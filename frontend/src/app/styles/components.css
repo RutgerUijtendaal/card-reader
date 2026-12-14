@@ -35,7 +35,7 @@
   }
 
   .input-base {
-    @apply w-full rounded-lg px-3 py-2 text-sm outline-none transition;
+    @apply w-full rounded-lg px-3 py-2 text-sm outline-hidden transition;
     border: 1px solid var(--color-input-border);
     background: var(--color-input-bg);
     color: var(--color-text);
