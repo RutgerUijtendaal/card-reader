@@ -456,7 +456,8 @@
     box-shadow: 0 1px 2px rgba(16, 21, 42, 0.06);
   }
 
-  .theme-card-frame-muted {
+  .theme-card-frame-muted,
+  .theme-card-frame-muted-on-hover:hover {
     @apply overflow-hidden border;
     border-color: var(--color-border);
     background: var(--color-surface-soft);
@@ -519,7 +520,8 @@
     box-shadow: 0 1px 2px rgba(4, 6, 18, 0.4);
   }
 
-  html.dark .theme-card-frame-muted {
+  html.dark .theme-card-frame-muted,
+  html.dark .theme-card-frame-muted-on-hover:hover {
     box-shadow: none;
   }
 
