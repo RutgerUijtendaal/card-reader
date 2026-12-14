@@ -143,7 +143,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import CollectionListCard from '@/shared/components/CollectionListCard.vue';
-import { Gamepad2, Share2, TriangleAlert } from 'lucide-vue-next';
+import { Gamepad2, Share2, TriangleAlert } from '@lucide/vue';
 import { useRouter, type RouteLocationRaw } from 'vue-router';
 import { toast } from 'vue-sonner';
 import { toAbsoluteApiUrl } from '@/shared/api/client';

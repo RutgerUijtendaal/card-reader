@@ -199,7 +199,7 @@
 
 <script setup lang="ts">
 import CardMarkupText from '@/domain/cards/components/CardMarkupText.vue';
-import { BookOpenText, Flag, Hash, HeartPulse, KeyRound, ScrollText, Sparkles, Swords, Tags } from 'lucide-vue-next';
+import { BookOpenText, Flag, Hash, HeartPulse, KeyRound, ScrollText, Sparkles, Swords, Tags } from '@lucide/vue';
 import { useRoute } from 'vue-router';
 import SymbolizedText from '@/domain/cards/components/SymbolizedText.vue';
 import { formatCardContentVersion, type CardGroupSummary, type CardVersionDetail, type SymbolLookupMap } from '@/domain/cards/types';

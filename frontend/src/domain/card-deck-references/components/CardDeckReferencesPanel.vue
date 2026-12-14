@@ -55,7 +55,7 @@
 </template>
 
 <script setup lang="ts">
-import { Plus } from 'lucide-vue-next';
+import { Plus } from '@lucide/vue';
 import { computed } from 'vue';
 import { RouterLink, useRoute } from 'vue-router';
 import type { CardDeckReferenceSummary } from '@/domain/card-deck-references/types';

@@ -74,7 +74,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { TriangleAlert } from 'lucide-vue-next';
+import { TriangleAlert } from '@lucide/vue';
 import { toAbsoluteApiUrl } from '@/shared/api/client';
 import SymbolToken from '@/domain/cards/components/SymbolToken.vue';
 import { formatDeckOwnerName } from '@/domain/decks/utils/display';

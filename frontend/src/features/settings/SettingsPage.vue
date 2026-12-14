@@ -239,7 +239,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { ArrowUpDown, Database, Eye, MousePointer2 } from 'lucide-vue-next';
+import { ArrowUpDown, Database, Eye, MousePointer2 } from '@lucide/vue';
 import type { Component } from 'vue';
 import { useRoute } from 'vue-router';
 import AppPageLayout from '@/shared/components/app/AppPageLayout.vue';

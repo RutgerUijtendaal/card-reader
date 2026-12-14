@@ -226,7 +226,7 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router';
 import { computed } from 'vue';
-import { LoaderCircle, Save, TriangleAlert, X } from 'lucide-vue-next';
+import { LoaderCircle, Save, TriangleAlert, X } from '@lucide/vue';
 import AppPageHeader from '@/shared/components/app/AppPageHeader.vue';
 import AppHeaderAction from '@/shared/components/app/AppHeaderAction.vue';
 import BuilderDraftRecoveryModal from '@/shared/components/builders/BuilderDraftRecoveryModal.vue';

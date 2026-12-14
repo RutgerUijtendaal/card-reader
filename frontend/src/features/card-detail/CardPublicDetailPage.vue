@@ -112,7 +112,7 @@
 
 <script setup lang="ts">
 import { onMounted, ref } from 'vue';
-import { Layers3, Pencil } from 'lucide-vue-next';
+import { Layers3, Pencil } from '@lucide/vue';
 import { useRoute } from 'vue-router';
 import { toast } from 'vue-sonner';
 import { getApiErrorMessage as extractErrorMessage } from '@/shared/api/errors';

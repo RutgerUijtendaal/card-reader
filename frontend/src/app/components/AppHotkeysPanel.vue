@@ -80,7 +80,7 @@
 
 <script setup lang="ts">
 import { computed, watch, type CSSProperties } from 'vue';
-import { ChevronRight, Keyboard } from 'lucide-vue-next';
+import { ChevronRight, Keyboard } from '@lucide/vue';
 import { useRoute } from 'vue-router';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';
 import { useCardPoolWorkspaceStore } from '@/domain/cards/cardPoolWorkspace';

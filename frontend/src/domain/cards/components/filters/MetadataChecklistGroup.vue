@@ -117,7 +117,7 @@
 
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
-import { ChevronDown, RotateCcw, Star } from 'lucide-vue-next';
+import { ChevronDown, RotateCcw, Star } from '@lucide/vue';
 import type { MetadataOption } from '@/domain/cards/types';
 import type { MetadataFavoriteGroup } from '@/domain/cards/composables/filters/useMetadataFilterFavorites';
 import { blurAfterFinePointerActivation } from '@/shared/utils/pointerFocus';

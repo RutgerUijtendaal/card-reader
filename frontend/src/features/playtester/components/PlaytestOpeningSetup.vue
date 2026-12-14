@@ -156,7 +156,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { useResizeObserver } from '@vueuse/core';
-import { ArrowLeft, ArrowRight } from 'lucide-vue-next';
+import { ArrowLeft, ArrowRight } from '@lucide/vue';
 import PlaytestCard from '@/features/playtester/components/PlaytestCard.vue';
 import PlaytestOpeningManaStep from '@/features/playtester/components/PlaytestOpeningManaStep.vue';
 import PlaytestOpeningSetupStep from '@/features/playtester/components/PlaytestOpeningSetupStep.vue';

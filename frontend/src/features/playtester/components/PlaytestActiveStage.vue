@@ -168,7 +168,7 @@
 
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue';
-import { Redo2, Undo2 } from 'lucide-vue-next';
+import { Redo2, Undo2 } from '@lucide/vue';
 import PlaytestCard from '@/features/playtester/components/PlaytestCard.vue';
 import PlaytestLowerBar, { type PlaytestLowerBarStackZone } from '@/features/playtester/components/PlaytestLowerBar.vue';
 import PlaytestVisualPile from '@/features/playtester/components/PlaytestVisualPile.vue';

@@ -101,7 +101,7 @@
 
 <script setup lang="ts">
 import { ref, watch } from 'vue';
-import { Database, GitMerge, History, Images, Layers3, LayoutTemplate, Tags, Users } from 'lucide-vue-next';
+import { Database, GitMerge, History, Images, Layers3, LayoutTemplate, Tags, Users } from '@lucide/vue';
 import AppHeaderAction from '@/shared/components/app/AppHeaderAction.vue';
 import AppPageHeader from '@/shared/components/app/AppPageHeader.vue';
 import { APP_SECTION_ICONS } from '@/shared/components/app/appSectionIcons';

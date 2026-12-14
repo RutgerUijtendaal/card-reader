@@ -386,7 +386,7 @@
 
 <script setup lang="ts">
 import { cardPoolLabel } from '@/domain/cards/cardPools';
-import { Activity, ExternalLink, RefreshCw } from 'lucide-vue-next';
+import { Activity, ExternalLink, RefreshCw } from '@lucide/vue';
 import { RouterLink } from 'vue-router';
 import type { OperationsQueueItem } from '@/domain/operations/types';
 import type { ImportJob, ImportJobDetail } from '@/features/import-jobs/types';

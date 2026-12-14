@@ -28,7 +28,7 @@
 </template>
 
 <script setup lang="ts">
-import { Ellipsis } from 'lucide-vue-next';
+import { Ellipsis } from '@lucide/vue';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';
 
 withDefaults(

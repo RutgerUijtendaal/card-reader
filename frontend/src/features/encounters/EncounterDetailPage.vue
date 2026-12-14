@@ -266,7 +266,7 @@
 import { computed, onBeforeUnmount, ref, watch } from 'vue';
 import { useLocalStorage } from '@vueuse/core';
 import { RouterLink, useRoute, useRouter } from 'vue-router';
-import { Pencil, Trash2 } from 'lucide-vue-next';
+import { Pencil, Trash2 } from '@lucide/vue';
 import { fetchEncounter, deleteEncounter, exportEncounter } from '@/domain/encounters/api';
 import type { EncounterRecord } from '@/domain/encounters/types';
 import type { CardFiltersResponse } from '@/domain/cards/types';

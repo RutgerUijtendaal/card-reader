@@ -101,7 +101,7 @@
 
 <script setup lang="ts">
 import { onKeyStroke, useFocus, useScrollLock } from '@vueuse/core';
-import { X } from 'lucide-vue-next';
+import { X } from '@lucide/vue';
 import { nextTick, ref, watch } from 'vue';
 import DeckTagPicker from '@/domain/decks/components/DeckTagPicker.vue';
 import type { DeckTagCatalog } from '@/domain/decks/types';

@@ -84,7 +84,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { RouterLink, type LocationQueryRaw } from 'vue-router';
-import { Pencil } from 'lucide-vue-next';
+import { Pencil } from '@lucide/vue';
 import type { EncounterSummary } from '@/domain/encounters/types';
 import { cardFactionLabel } from '@/domain/cards/cardFactions';
 import { toAbsoluteApiUrl } from '@/shared/api/client';

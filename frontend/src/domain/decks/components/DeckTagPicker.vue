@@ -131,7 +131,7 @@
 
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
-import { Check, Plus, X } from 'lucide-vue-next';
+import { Check, Plus, X } from '@lucide/vue';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';
 import AppFormSection from '@/shared/components/app/AppFormSection.vue';
 import type { DeckTagCatalog, DeckTagOption } from '@/domain/decks/types';

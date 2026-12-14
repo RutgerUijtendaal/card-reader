@@ -55,7 +55,7 @@ import MetadataPillGroup, {
   type MetadataPillOptionGroup,
 } from '@/domain/cards/components/filters/MetadataPillGroup.vue';
 import AppFilterChip from '@/shared/components/app/AppFilterChip.vue';
-import { X } from 'lucide-vue-next';
+import { X } from '@lucide/vue';
 import type { DeckBrowseFiltersController } from '@/features/decks/composables/useDeckBrowseFilters';
 
 const props = defineProps<{

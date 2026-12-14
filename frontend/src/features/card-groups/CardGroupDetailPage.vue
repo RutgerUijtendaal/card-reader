@@ -96,7 +96,7 @@
 
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from 'vue';
-import { Layers3 } from 'lucide-vue-next';
+import { Layers3 } from '@lucide/vue';
 import { useRoute, useRouter } from 'vue-router';
 import { toAbsoluteApiUrl } from '@/shared/api/client';
 import { fetchCardFilters } from '@/domain/cards/api';

@@ -257,7 +257,7 @@
 
 <script setup lang="ts">
 import { computed, type FunctionalComponent } from 'vue';
-import { X } from 'lucide-vue-next';
+import { X } from '@lucide/vue';
 import AppFilterChip from '@/shared/components/app/AppFilterChip.vue';
 import MetadataChecklistGroup from '@/domain/cards/components/filters/MetadataChecklistGroup.vue';
 import MetadataPillGroup from '@/domain/cards/components/filters/MetadataPillGroup.vue';

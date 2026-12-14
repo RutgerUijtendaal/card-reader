@@ -153,7 +153,7 @@
 
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
-import { ArrowRightLeft, GripVertical, Trash2 } from 'lucide-vue-next';
+import { ArrowRightLeft, GripVertical, Trash2 } from '@lucide/vue';
 import CardCompactRowContent from '@/domain/cards/components/CardCompactRowContent.vue';
 import CardRowHoverPreview from '@/domain/cards/components/CardRowHoverPreview.vue';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';

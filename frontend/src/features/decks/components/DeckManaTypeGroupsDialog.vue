@@ -258,7 +258,7 @@
 
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
-import { ArrowDown, ArrowUp, Eye, EyeOff, Pencil, Plus, Trash2, X } from 'lucide-vue-next';
+import { ArrowDown, ArrowUp, Eye, EyeOff, Pencil, Plus, Trash2, X } from '@lucide/vue';
 import AppModal from '@/shared/components/modals/AppModal.vue';
 import { isManaTypeKey } from '@/domain/cards/utils/gallery/cardSort';
 import {

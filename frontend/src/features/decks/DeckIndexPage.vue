@@ -233,7 +233,7 @@
 
 <script setup lang="ts">
 import { useDebounceFn, useIntersectionObserver } from '@vueuse/core';
-import { Pencil, Tags, Trash2 } from 'lucide-vue-next';
+import { Pencil, Tags, Trash2 } from '@lucide/vue';
 import { computed, nextTick, onMounted, ref, shallowRef, watch } from 'vue';
 import { toast } from 'vue-sonner';
 import { useRoute, useRouter } from 'vue-router';

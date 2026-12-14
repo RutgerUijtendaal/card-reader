@@ -54,7 +54,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { ChevronsUpDown, LogOut } from 'lucide-vue-next';
+import { ChevronsUpDown, LogOut } from '@lucide/vue';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';
 import { useAuthStore } from '@/domain/session/store';
 

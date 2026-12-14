@@ -46,7 +46,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { ImageOff } from 'lucide-vue-next';
+import { ImageOff } from '@lucide/vue';
 import { toAbsoluteApiUrl } from '@/shared/api/client';
 import AppSelect from '@/shared/components/app/AppSelect.vue';
 import type { CardBackRecord } from '@/domain/card-backs/types';

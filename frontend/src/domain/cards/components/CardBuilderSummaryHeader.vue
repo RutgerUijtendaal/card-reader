@@ -77,7 +77,7 @@
   </div>
 </template>
 <script setup lang="ts">
-import { ChevronDown } from 'lucide-vue-next';
+import { ChevronDown } from '@lucide/vue';
 import type { CardListItem } from '@/domain/cards/types';
 import { toAbsoluteApiUrl } from '@/shared/api/client';
 withDefaults(

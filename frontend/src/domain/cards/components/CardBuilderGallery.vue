@@ -91,7 +91,7 @@
 
 <script setup lang="ts">
 import { computed, watchEffect, ref } from 'vue';
-import { Minus, Plus } from 'lucide-vue-next';
+import { Minus, Plus } from '@lucide/vue';
 import CardGalleryItem from '@/domain/cards/components/CardGalleryItem.vue';
 import {
   createLoadingShimItems,

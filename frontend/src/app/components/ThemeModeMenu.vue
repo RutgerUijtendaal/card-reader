@@ -61,7 +61,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { LaptopMinimal, MoonStar, SunMedium } from 'lucide-vue-next';
+import { LaptopMinimal, MoonStar, SunMedium } from '@lucide/vue';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';
 import { useTheme, type ThemePreference } from '@/shared/composables/useTheme';
 

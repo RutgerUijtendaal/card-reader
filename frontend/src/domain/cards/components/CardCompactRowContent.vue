@@ -78,7 +78,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { TriangleAlert } from 'lucide-vue-next';
+import { TriangleAlert } from '@lucide/vue';
 import { toAbsoluteApiUrl } from '@/shared/api/client';
 import SymbolizedText from '@/domain/cards/components/SymbolizedText.vue';
 import type { CardHoverTooltipModel } from '@/domain/cards/types/cardModels';

@@ -23,7 +23,7 @@
   </div>
 </template>
 <script setup lang="ts">
-import { Cloud, CloudUpload, LoaderCircle } from 'lucide-vue-next';
+import { Cloud, CloudUpload, LoaderCircle } from '@lucide/vue';
 defineProps<{
   busy: boolean;
   dirty: boolean;

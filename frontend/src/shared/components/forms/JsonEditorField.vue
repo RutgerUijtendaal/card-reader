@@ -120,7 +120,7 @@
 
 <script setup lang="ts">
 import { computed, ref, useId } from 'vue';
-import { CircleAlert, CircleCheck, CircleHelp } from 'lucide-vue-next';
+import { CircleAlert, CircleCheck, CircleHelp } from '@lucide/vue';
 import { toast } from 'vue-sonner';
 import AppModal from '@/shared/components/modals/AppModal.vue';
 

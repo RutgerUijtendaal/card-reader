@@ -158,7 +158,7 @@
 
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
-import { ChevronDown, RotateCcw } from 'lucide-vue-next';
+import { ChevronDown, RotateCcw } from '@lucide/vue';
 import {
   getTriStateSelection,
   getTriStateSelectionClass,

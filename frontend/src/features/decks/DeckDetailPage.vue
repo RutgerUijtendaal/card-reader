@@ -283,7 +283,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue';
 import { useLocalStorage } from '@vueuse/core';
-import { ChevronRight, Gamepad2, Gauge, Pencil, Share2, X } from 'lucide-vue-next';
+import { ChevronRight, Gamepad2, Gauge, Pencil, Share2, X } from '@lucide/vue';
 import { RouterLink, useRoute } from 'vue-router';
 import { toast } from 'vue-sonner';
 import { toAbsoluteApiUrl } from '@/shared/api/client';

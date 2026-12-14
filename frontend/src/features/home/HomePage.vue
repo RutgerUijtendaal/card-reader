@@ -117,7 +117,7 @@
 
 <script setup lang="ts">
 import { computed } from 'vue';
-import { LogIn } from 'lucide-vue-next';
+import { LogIn } from '@lucide/vue';
 import type { RouteLocationRaw } from 'vue-router';
 import { RouterLink } from 'vue-router';
 import {

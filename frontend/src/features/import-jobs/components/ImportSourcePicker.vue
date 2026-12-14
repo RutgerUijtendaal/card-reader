@@ -120,7 +120,7 @@
 </template>
 
 <script setup lang="ts">
-import { FolderOpen, ImagePlus, UploadCloud } from 'lucide-vue-next';
+import { FolderOpen, ImagePlus, UploadCloud } from '@lucide/vue';
 import { computed, ref, watch } from 'vue';
 
 const SUPPORTED_IMAGE_EXTENSIONS = ['.png', '.jpg', '.jpeg', '.webp'];

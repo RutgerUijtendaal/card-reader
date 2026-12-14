@@ -137,7 +137,7 @@
 </template>
 <script setup lang="ts">
 import { nextTick, ref, watch } from 'vue';
-import { Ellipsis, Pencil, Plus, Trash2 } from 'lucide-vue-next';
+import { Ellipsis, Pencil, Plus, Trash2 } from '@lucide/vue';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';
 import ConfirmModal from '@/shared/components/modals/ConfirmModal.vue';
 const props = defineProps<{

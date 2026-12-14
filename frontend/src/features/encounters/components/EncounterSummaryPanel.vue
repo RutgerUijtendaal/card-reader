@@ -92,7 +92,7 @@
 <script setup lang="ts">
 import { computed, ref, shallowRef, watch } from 'vue';
 import { useSortable } from '@vueuse/integrations/useSortable';
-import { Crown, FileText, LayoutGrid } from 'lucide-vue-next';
+import { Crown, FileText, LayoutGrid } from '@lucide/vue';
 import BuilderPanelTabs from '@/shared/components/builders/BuilderPanelTabs.vue';
 import CardBuilderBoards from '@/domain/cards/components/CardBuilderBoards.vue';
 import CardBuilderEntryRow from '@/domain/cards/components/CardBuilderEntryRow.vue';

@@ -140,7 +140,7 @@
 <script setup lang="ts">
 import { useSortable } from '@vueuse/integrations/useSortable';
 import { computed, nextTick, onBeforeUnmount, ref, shallowRef, watch } from 'vue';
-import { Crown, FileText, LayoutGrid } from 'lucide-vue-next';
+import { Crown, FileText, LayoutGrid } from '@lucide/vue';
 import BuilderPanelTabs from '@/shared/components/builders/BuilderPanelTabs.vue';
 import { toAbsoluteApiUrl } from '@/shared/api/client';
 import { useFloatingPopover } from '@/shared/composables/useFloatingPopover';
