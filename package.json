@@ -25,6 +25,6 @@
     "format": "turbo run format"
   },
   "devDependencies": {
-    "turbo": "^2.11.14"
+    "turbo": "^2.11.17"
   }
 }
